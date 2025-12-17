@@ -1,0 +1,119 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth; /* Faz o pulo para o mês ser suave */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #444444;
+    line-height: 1.6;
+}
+
+/* Menu de Navegação */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #ff6600; /* Cor laranja igual ao quadro */
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Header */
+.hero {
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #11100f;
+    color: rgb(241, 89, 19);
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* Timeline Container */
+.timeline-container {
+    max-width: 800px;
+    margin: 40px auto;
+    position: relative;
+    padding: 20px;
+}
+
+/* A linha vertical cinza */
+.timeline-container::before {
+    content: '';
+    position: absolute;
+    left: 50px;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background: #ccc;
+}
+
+/* Seções Mensais */
+.month-section {
+    position: relative;
+    margin-bottom: 60px;
+    padding-left: 80px;
+}
+.event-img {
+    width: 60%;          /* A imagem ocupa toda a largura da caixa branca */
+    max-height: 300px;    /* Define uma altura máxima */
+    object-fit: cover;    /* Corta a imagem sem distorcer para caber no espaço */
+    border-radius: 12px;   /* Deixa as pontas arredondadas */
+    margin: 10px 0;       /* Dá um espaço em cima e embaixo da foto */
+    display: block;
+}
+
+/* O círculo com a data */
+.date-circle {
+    position: absolute;
+    left: 27px;
+    top: 0;
+    width: 50px;
+    height: 50px;
+    background: #e66712;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 0.8rem;
+    z-index: 2;
+}
+
+/* Caixa de Conteúdo */
+.content-box {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.event {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px dashed #eee;
+}
+
+.event h3 {
+    font-size: 1.1rem;
+    color: #ff6600;
+}
